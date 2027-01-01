@@ -2,7 +2,7 @@
 # يختار فيديو اليوم حسب التاريخ (بلا حفظ حالة). يوم 0 = 2027-01-01 (Short_02).
 import json, os, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
-START = datetime.date(2027, 1, 1)            # Short_02 ليوم 0 (أُرسل يدويا)، Short_03 ليوم 1، ...
+START = datetime.date(2026, 12, 31)            # Short_02 ليوم 0 (أُرسل يدويا)، Short_03 ليوم 1، ...
 TZ = datetime.timezone(datetime.timedelta(hours=3))   # إسطنبول
 
 posts = json.load(open(os.path.join(HERE, "posts.json"), encoding="utf-8"))
